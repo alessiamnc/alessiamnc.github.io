@@ -1,5 +1,6 @@
 ---
 title: Miscellaneous
+draft: true
 type: landing
 
 sections:
